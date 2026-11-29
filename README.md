@@ -1,1 +1,1 @@
-An Expense Tracker that helps users manage their daily spending efficiently.
+An Expense Tracker that helps users efficiently track, organize and manage their personal expenses.
