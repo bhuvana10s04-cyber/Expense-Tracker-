@@ -1,2 +1,1 @@
-A smart application for tracking and organising personal expenses
-
+An Expense Tracker that helps users efficiently track, organize and manage their personal expenses.
